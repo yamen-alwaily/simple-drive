@@ -1,0 +1,23 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore local environment files, keep example template.
+/.env*
+!/.env.example
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles, but keep the directory.
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# Ignore local blob storage directory.
+/storage/
+
+# Ignore key files for decrypting credentials and more.
+/config/*.key
